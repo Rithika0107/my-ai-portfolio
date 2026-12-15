@@ -1,0 +1,121 @@
+review_id,product,rating,review_text,review_date
+REV0001,Wireless Earbuds,5,Excellent quality for the price. Delivery was fast and the packaging was neat.,2025-01-05
+REV0002,Desk Lamp,4,"Good product overall, but the price is a little high. Quality is reliable.",2025-01-08
+REV0003,Running Shoes,2,Poor quality and disappointing packaging. It arrived later than promised.,2025-01-11
+REV0004,Smart Water Bottle,1,Very bad experience. Delivery was delayed and customer service did not help.,2025-01-14
+REV0005,Fitness Tracker,3,"The product is okay. Quality is average, but the price seems fair.",2025-01-17
+REV0006,Coffee Maker,5,Worth every rupee! Great build quality and quick delivery.,2025-01-20
+REV0007,Laptop Backpack,2,Too expensive for what you get. The quality does not justify the price.,2025-01-23
+REV0008,Travel Mug,4,Nice packaging and good quality. Delivery could have been quicker.,2025-01-26
+REV0009,Phone Stand,1,Not happy with the product. Poor service and damaged packaging.,2025-01-29
+REV0010,Bluetooth Speaker,3,"It works as expected, nothing special. The price and quality are both average.",2025-02-01
+REV0011,Wireless Earbuds,4,"Good value for money, though the packaging could be improved.",2025-02-04
+REV0012,Desk Lamp,2,The item came late. Delivery tracking was confusing and support was unresponsive.,2025-02-07
+REV0013,Running Shoes,5,"Fantastic quality, easy to use, and carefully packed. Highly recommended.",2025-02-10
+REV0014,Smart Water Bottle,3,"Decent product, but setup was difficult. Customer service answered eventually.",2025-02-13
+REV0015,Fitness Tracker,1,What a brilliant idea... if the goal was to waste money. Terrible quality.,2025-02-16
+REV0016,Coffee Maker,4,"Product is useful and sturdy. Price is reasonable, but delivery took extra days.",2025-02-19
+REV0017,Laptop Backpack,2,"Looks nice, but the material feels cheap. Not worth the price.",2025-02-22
+REV0018,Travel Mug,5,"Superb experience, fast shipping, secure packaging, and excellent quality.",2025-02-25
+REV0019,Phone Stand,3,"Quality is good, but it is overpriced. Delivery was on time.",2025-02-28
+REV0020,Bluetooth Speaker,2,"Product okay-ish hai, par delivery bahut late thi aur packaging damaged thi.",2025-03-03
+REV0021,Wireless Earbuds,4,"Kaafi achha product hai, quality solid hai. Price thoda high hai.",2025-03-06
+REV0022,Desk Lamp,1,Bilkul pasand nahi aaya. Service poor thi and product damaged mila.,2025-03-09
+REV0023,Running Shoes,5,"Mast product! Paisa vasool, packaging bhi achhi aur delivery fast thi.",2025-03-12
+REV0024,Smart Water Bottle,3,"The product is useful, but quality and service need improvement.",2025-03-15
+REV0025,Fitness Tracker,4,Happy with the purchase. Good quality and helpful customer service.,2025-03-18
+REV0026,Coffee Maker,2,"The price is low, but the poor quality makes it a bad deal.",2025-03-21
+REV0027,Laptop Backpack,5,Excellent product and very secure packaging. Arrived earlier than expected.,2025-03-24
+REV0028,Travel Mug,1,Customer support ignored my messages. The product stopped working quickly.,2025-03-27
+REV0029,Phone Stand,3,"Average experience: fair price, average quality, and normal delivery.",2025-03-30
+REV0030,Bluetooth Speaker,4,"Works well so far. Packaging was neat, although delivery was delayed.",2025-04-02
+REV0031,Smart Water Bottle,5,Excellent quality for the price. Delivery was fast and the packaging was neat.,2025-04-05
+REV0032,Fitness Tracker,4,"Good product overall, but the price is a little high. Quality is reliable.",2025-04-08
+REV0033,Coffee Maker,2,Poor quality and disappointing packaging. It arrived later than promised.,2025-04-11
+REV0034,Laptop Backpack,1,Very bad experience. Delivery was delayed and customer service did not help.,2025-04-14
+REV0035,Travel Mug,3,"The product is okay. Quality is average, but the price seems fair.",2025-04-17
+REV0036,Phone Stand,5,Worth every rupee! Great build quality and quick delivery.,2025-04-20
+REV0037,Bluetooth Speaker,2,Too expensive for what you get. The quality does not justify the price.,2025-04-23
+REV0038,Wireless Earbuds,4,Nice packaging and good quality. Delivery could have been quicker.,2025-04-26
+REV0039,Desk Lamp,1,Not happy with the product. Poor service and damaged packaging.,2025-04-29
+REV0040,Running Shoes,3,"It works as expected, nothing special. The price and quality are both average.",2025-05-02
+REV0041,Smart Water Bottle,4,"Good value for money, though the packaging could be improved.",2025-05-05
+REV0042,Fitness Tracker,2,The item came late. Delivery tracking was confusing and support was unresponsive.,2025-05-08
+REV0043,Coffee Maker,5,"Fantastic quality, easy to use, and carefully packed. Highly recommended.",2025-05-11
+REV0044,Laptop Backpack,3,"Decent product, but setup was difficult. Customer service answered eventually.",2025-05-14
+REV0045,Travel Mug,1,What a brilliant idea... if the goal was to waste money. Terrible quality.,2025-05-17
+REV0046,Phone Stand,4,"Product is useful and sturdy. Price is reasonable, but delivery took extra days.",2025-05-20
+REV0047,Bluetooth Speaker,2,"Looks nice, but the material feels cheap. Not worth the price.",2025-05-23
+REV0048,Wireless Earbuds,5,"Superb experience, fast shipping, secure packaging, and excellent quality.",2025-05-26
+REV0049,Desk Lamp,3,"Quality is good, but it is overpriced. Delivery was on time.",2025-05-29
+REV0050,Running Shoes,2,"Product okay-ish hai, par delivery bahut late thi aur packaging damaged thi.",2025-06-01
+REV0051,Smart Water Bottle,4,"Kaafi achha product hai, quality solid hai. Price thoda high hai.",2025-06-04
+REV0052,Fitness Tracker,1,Bilkul pasand nahi aaya. Service poor thi and product damaged mila.,2025-06-07
+REV0053,Coffee Maker,5,"Mast product! Paisa vasool, packaging bhi achhi aur delivery fast thi.",2025-06-10
+REV0054,Laptop Backpack,3,"The product is useful, but quality and service need improvement.",2025-06-13
+REV0055,Travel Mug,4,Happy with the purchase. Good quality and helpful customer service.,2025-06-16
+REV0056,Phone Stand,2,"The price is low, but the poor quality makes it a bad deal.",2025-06-19
+REV0057,Bluetooth Speaker,5,Excellent product and very secure packaging. Arrived earlier than expected.,2025-06-22
+REV0058,Wireless Earbuds,1,Customer support ignored my messages. The product stopped working quickly.,2025-06-25
+REV0059,Desk Lamp,3,"Average experience: fair price, average quality, and normal delivery.",2025-06-28
+REV0060,Running Shoes,4,"Works well so far. Packaging was neat, although delivery was delayed.",2025-07-01
+REV0061,Laptop Backpack,5,Excellent quality for the price. Delivery was fast and the packaging was neat.,2025-07-04
+REV0062,Travel Mug,4,"Good product overall, but the price is a little high. Quality is reliable.",2025-07-07
+REV0063,Phone Stand,2,Poor quality and disappointing packaging. It arrived later than promised.,2025-07-10
+REV0064,Bluetooth Speaker,1,Very bad experience. Delivery was delayed and customer service did not help.,2025-07-13
+REV0065,Wireless Earbuds,3,"The product is okay. Quality is average, but the price seems fair.",2025-07-16
+REV0066,Desk Lamp,5,Worth every rupee! Great build quality and quick delivery.,2025-07-19
+REV0067,Running Shoes,2,Too expensive for what you get. The quality does not justify the price.,2025-07-22
+REV0068,Smart Water Bottle,4,Nice packaging and good quality. Delivery could have been quicker.,2025-07-25
+REV0069,Fitness Tracker,1,Not happy with the product. Poor service and damaged packaging.,2025-07-28
+REV0070,Coffee Maker,3,"It works as expected, nothing special. The price and quality are both average.",2025-07-31
+REV0071,Laptop Backpack,4,"Good value for money, though the packaging could be improved.",2025-08-03
+REV0072,Travel Mug,2,The item came late. Delivery tracking was confusing and support was unresponsive.,2025-08-06
+REV0073,Phone Stand,5,"Fantastic quality, easy to use, and carefully packed. Highly recommended.",2025-08-09
+REV0074,Bluetooth Speaker,3,"Decent product, but setup was difficult. Customer service answered eventually.",2025-08-12
+REV0075,Wireless Earbuds,1,What a brilliant idea... if the goal was to waste money. Terrible quality.,2025-08-15
+REV0076,Desk Lamp,4,"Product is useful and sturdy. Price is reasonable, but delivery took extra days.",2025-08-18
+REV0077,Running Shoes,2,"Looks nice, but the material feels cheap. Not worth the price.",2025-08-21
+REV0078,Smart Water Bottle,5,"Superb experience, fast shipping, secure packaging, and excellent quality.",2025-08-24
+REV0079,Fitness Tracker,3,"Quality is good, but it is overpriced. Delivery was on time.",2025-08-27
+REV0080,Coffee Maker,2,"Product okay-ish hai, par delivery bahut late thi aur packaging damaged thi.",2025-08-30
+REV0081,Laptop Backpack,4,"Kaafi achha product hai, quality solid hai. Price thoda high hai.",2025-09-02
+REV0082,Travel Mug,1,Bilkul pasand nahi aaya. Service poor thi and product damaged mila.,2025-09-05
+REV0083,Phone Stand,5,"Mast product! Paisa vasool, packaging bhi achhi aur delivery fast thi.",2025-09-08
+REV0084,Bluetooth Speaker,3,"The product is useful, but quality and service need improvement.",2025-09-11
+REV0085,Wireless Earbuds,4,Happy with the purchase. Good quality and helpful customer service.,2025-09-14
+REV0086,Desk Lamp,2,"The price is low, but the poor quality makes it a bad deal.",2025-09-17
+REV0087,Running Shoes,5,Excellent product and very secure packaging. Arrived earlier than expected.,2025-09-20
+REV0088,Smart Water Bottle,1,Customer support ignored my messages. The product stopped working quickly.,2025-09-23
+REV0089,Fitness Tracker,3,"Average experience: fair price, average quality, and normal delivery.",2025-09-26
+REV0090,Coffee Maker,4,"Works well so far. Packaging was neat, although delivery was delayed.",2025-09-29
+REV0091,Bluetooth Speaker,5,Excellent quality for the price. Delivery was fast and the packaging was neat.,2025-10-02
+REV0092,Wireless Earbuds,4,"Good product overall, but the price is a little high. Quality is reliable.",2025-10-05
+REV0093,Desk Lamp,2,Poor quality and disappointing packaging. It arrived later than promised.,2025-10-08
+REV0094,Running Shoes,1,Very bad experience. Delivery was delayed and customer service did not help.,2025-10-11
+REV0095,Smart Water Bottle,3,"The product is okay. Quality is average, but the price seems fair.",2025-10-14
+REV0096,Fitness Tracker,5,Worth every rupee! Great build quality and quick delivery.,2025-10-17
+REV0097,Coffee Maker,2,Too expensive for what you get. The quality does not justify the price.,2025-10-20
+REV0098,Laptop Backpack,4,Nice packaging and good quality. Delivery could have been quicker.,2025-10-23
+REV0099,Travel Mug,1,Not happy with the product. Poor service and damaged packaging.,2025-10-26
+REV0100,Phone Stand,3,"It works as expected, nothing special. The price and quality are both average.",2025-10-29
+REV0101,Bluetooth Speaker,4,"Good value for money, though the packaging could be improved.",2025-11-01
+REV0102,Wireless Earbuds,2,The item came late. Delivery tracking was confusing and support was unresponsive.,2025-11-04
+REV0103,Desk Lamp,5,"Fantastic quality, easy to use, and carefully packed. Highly recommended.",2025-11-07
+REV0104,Running Shoes,3,"Decent product, but setup was difficult. Customer service answered eventually.",2025-11-10
+REV0105,Smart Water Bottle,1,What a brilliant idea... if the goal was to waste money. Terrible quality.,2025-11-13
+REV0106,Fitness Tracker,4,"Product is useful and sturdy. Price is reasonable, but delivery took extra days.",2025-11-16
+REV0107,Coffee Maker,2,"Looks nice, but the material feels cheap. Not worth the price.",2025-11-19
+REV0108,Laptop Backpack,5,"Superb experience, fast shipping, secure packaging, and excellent quality.",2025-11-22
+REV0109,Travel Mug,3,"Quality is good, but it is overpriced. Delivery was on time.",2025-11-25
+REV0110,Phone Stand,2,"Product okay-ish hai, par delivery bahut late thi aur packaging damaged thi.",2025-11-28
+REV0111,Bluetooth Speaker,4,"Kaafi achha product hai, quality solid hai. Price thoda high hai.",2025-01-05
+REV0112,Wireless Earbuds,1,Bilkul pasand nahi aaya. Service poor thi and product damaged mila.,2025-01-08
+REV0113,Desk Lamp,5,"Mast product! Paisa vasool, packaging bhi achhi aur delivery fast thi.",2025-01-11
+REV0114,Running Shoes,3,"The product is useful, but quality and service need improvement.",2025-01-14
+REV0115,Smart Water Bottle,4,Happy with the purchase. Good quality and helpful customer service.,2025-01-17
+REV0116,Fitness Tracker,2,"The price is low, but the poor quality makes it a bad deal.",2025-01-20
+REV0117,Coffee Maker,5,Excellent product and very secure packaging. Arrived earlier than expected.,2025-01-23
+REV0118,Laptop Backpack,1,Customer support ignored my messages. The product stopped working quickly.,2025-01-26
+REV0119,Travel Mug,3,"Average experience: fair price, average quality, and normal delivery.",2025-01-29
+REV0120,Phone Stand,4,"Works well so far. Packaging was neat, although delivery was delayed.",2025-02-01
