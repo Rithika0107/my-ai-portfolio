@@ -2,7 +2,7 @@
 
 **Name:**
 **Course:** Generative AI Module
-**Batch / Year:**
+**Batch / Year:** 2028/3rd Year
 
 ## About me
 Write 2 to 3 lines about yourself.
