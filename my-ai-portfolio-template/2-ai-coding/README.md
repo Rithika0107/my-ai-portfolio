@@ -12,8 +12,7 @@ I explored how AI tools can help generate code, understand programming concepts,
 |---|---|
 | `GenAi_Foundations.ipynb` | Practical exercises covering Generative AI foundations. |
 | `Groq_bot.ipynb` | Implementation and experimentation with a Groq API-powered chatbot. |
-| `AI_Coding_Example.md` | Demonstration of AI-assisted coding using Python. |
-| `Bug_Fixing_Example.md` | Documentation of a programming bug, debugging process, and solution. |
+
 
 ## 🛠️ Tools & Technologies
 
